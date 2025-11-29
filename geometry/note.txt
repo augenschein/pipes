@@ -1,0 +1,11 @@
+The *.obj files were generated using Blender.
+
+Specified options for export were:
+    Up Axis:      +Z
+    Forward Axis: +X
+    Triangulate Mesh _enabled_
+    UV Coordinates _disabled_
+    Material _disabled_
+
+The *.hpp files are generated like this:
+    $ ../build/compile file.obj > file.hpp
